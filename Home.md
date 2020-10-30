@@ -34,7 +34,7 @@ summaryOfStudies(p) #false discovery, should be close to 0.05
 Note that false discovery here is basically 0.05 which is as it should be given that this is the level of alpha. 
 
 ## Focusing on your data
-See [here](https://github.com/ben-domingue/InteractionStudio/wiki/Focusing-on-your-data)
+See [here](https://github.com/ben-domingue/InteractionStudio/wiki/Focusing-on-your-data) for an example of how to use `myStudio` to produce power/FDR estimates for **your** data.
 
 ## Other Examples
 * [Non-normal outcomes](https://github.com/ben-domingue/InteractionStudio/wiki/Outcomes-not-based-on-the-normal-distribution)
