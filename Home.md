@@ -38,3 +38,4 @@ Note that false discovery here is basically 0.05 which is as it should be given 
 * [Transformed outcomes](https://github.com/ben-domingue/InteractionStudio/wiki/Transformed-outcome)
 * [Identifying parameters](https://github.com/ben-domingue/InteractionStudio/wiki/How-to-identify-relevant-parameters-for-empirical-use-cases)
 * [Cases with non-continuous predictors](https://github.com/ben-domingue/InteractionStudio/wiki/Non-MVN-predictors)
+* [Resampling predictors](https://github.com/ben-domingue/InteractionStudio/wiki/Resampling-predictors)
