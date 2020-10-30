@@ -13,10 +13,5 @@ model<-model_options("linear")
 p<-manyStudies(Nsim=1000,
             b1=b1,b2=b2,b3=b3,rho=rho,gammaToY=gammaToY,model=model,
             xz=xz
-	    )	    sim_xz
-summaryOfStudies(p) 
-#power substantially reduced compared to
-p<-manyStudies(Nsim=1000,
-            b1=b1,b2=b2,b3=b3,rho=rho,gammaToY=gammaToY,model=model
-	    )
+	    )	    
 summaryOfStudies(p) 
