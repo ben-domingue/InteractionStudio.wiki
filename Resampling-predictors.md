@@ -11,7 +11,7 @@ library(InteractionStudio)
 gammaToY<-gammaToY_options("linear")
 model<-model_options("linear")
 p<-manyStudies(Nsim=1000,
-            b1=b1,b2=b2,b3=b3,rho=rho,gammaToY=gammaToY,model=model,
+            b1=b1,b2=b2,b3=b3,gammaToY=gammaToY,model=model,
             xz=xz
 	    )	    
 summaryOfStudies(p) 
