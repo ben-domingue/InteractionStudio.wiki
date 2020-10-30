@@ -35,4 +35,5 @@ Note that false discovery here is basically 0.05 which is as it should be given 
 
 ## Other Examples
 * [Non-normal outcomes](https://github.com/ben-domingue/InteractionStudio/wiki/Outcomes-not-based-on-the-normal-distribution)
+* [Transformed outcomes](https://github.com/ben-domingue/InteractionStudio/wiki/Transformed-outcome)
 * [Identifying parameters](https://github.com/ben-domingue/InteractionStudio/wiki/How-to-identify-relevant-parameters-for-empirical-use-cases)
