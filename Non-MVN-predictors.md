@@ -18,10 +18,10 @@ p<-manyStudies(Nsim=1000,
             b1=b1,b2=b2,b3=b3,rho=rho,gammaToY=gammaToY,model=model,
 	    sim_xz=sim_xz
 	    )
-summaryOfStudies(p) #false discovery, should be close to 0.05
+summaryOfStudies(p) 
 #power substantially reduced compared to
 p<-manyStudies(Nsim=1000,
             b1=b1,b2=b2,b3=b3,rho=rho,gammaToY=gammaToY,model=model
 	    #sim_xz=sim_xz #xz will be multivariate normal
 	    )
-summaryOfStudies(p) #false discovery, should be close to 0.05
+summaryOfStudies(p) 
