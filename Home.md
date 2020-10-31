@@ -37,8 +37,8 @@ Note that false discovery here is basically 0.05 which is as it should be given 
 See [here](https://github.com/ben-domingue/InteractionStudio/wiki/Focusing-on-your-data) for an example of how to use `myStudio` to produce power/FDR estimates for **your** data.
 
 ## Other Examples
-* [Non-normal outcomes](https://github.com/ben-domingue/InteractionStudio/wiki/Outcomes-not-based-on-the-normal-distribution)
-* [Transformed outcomes](https://github.com/ben-domingue/InteractionStudio/wiki/Transformed-outcome)
-* [Identifying parameters](https://github.com/ben-domingue/InteractionStudio/wiki/How-to-identify-relevant-parameters-for-empirical-use-cases)
-* [Cases with non-continuous predictors](https://github.com/ben-domingue/InteractionStudio/wiki/Non-MVN-predictors)
-* [Resampling predictors](https://github.com/ben-domingue/InteractionStudio/wiki/Resampling-predictors)
+* [Non-normal outcomes](https://github.com/ben-domingue/InteractionStudio/wiki/Outcomes-not-based-on-the-normal-distribution): What to do if your outcome is binary, count, or ordinal.
+* [Transformed outcomes](https://github.com/ben-domingue/InteractionStudio/wiki/Transformed-outcome): What to do if your outcome has a transformed normal distribution (e.g., censoring).
+* [Identifying parameters](https://github.com/ben-domingue/InteractionStudio/wiki/How-to-identify-relevant-parameters-for-empirical-use-cases): How to pick the simulation parameters for your study.
+* [Cases with non-continuous predictors](https://github.com/ben-domingue/InteractionStudio/wiki/Non-MVN-predictors): What if you are interested in, for example, the interaction between a continuous predictor and a dichotomous predictor (e.g., sex)?
+* [Resampling predictors](https://github.com/ben-domingue/InteractionStudio/wiki/Resampling-predictors): 
