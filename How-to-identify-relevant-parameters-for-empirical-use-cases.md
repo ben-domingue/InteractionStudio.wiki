@@ -7,4 +7,4 @@ library(InteractionStudio)
 model<-model_options("linear",print=TRUE)
 S<-model(data.frame(y=y,x=x,z=z),fm=as.formula(y~x+z))
 ```
-In this case, simulation studies may want to focus on estimates from `S`.
+In this case, simulation studies may want to focus on estimates from `S`. See also the suggested approach with `myStudy` that we describe [here](https://github.com/ben-domingue/InteractionStudio/wiki/Focusing-on-your-data).
