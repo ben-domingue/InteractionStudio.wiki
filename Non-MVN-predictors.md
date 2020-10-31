@@ -19,9 +19,13 @@ p<-manyStudies(Nsim=1000,
 	    sim_xz=sim_xz
 	    )
 summaryOfStudies(p) 
-#power substantially reduced compared to
+```
+We can compare the power for this case with a (correlated) continuous and dichotomous predictor to one with two continuous predictors:
+```
 p<-manyStudies(Nsim=1000,
             b1=b1,b2=b2,b3=b3,rho=rho,gammaToY=gammaToY,model=model
 	    #sim_xz=sim_xz #xz will be multivariate normal
 	    )
 summaryOfStudies(p) 
+```
+Power is substantially reduced when one of the predictors is dichotomous.
